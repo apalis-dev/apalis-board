@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump actix-web-lab from 0.29.5 to 0.30.0 ([#190](https://github.com/apalis-dev/apalis-board/pull/190))
 ## [1.3.0](https://github.com/apalis-dev/apalis-board/releases/tag/v1.3.0)
 
 - *deps(deps)*: bump salvo from 1.1.2 to 1.2.1 ([#178](https://github.com/apalis-dev/apalis-board/pull/178))
