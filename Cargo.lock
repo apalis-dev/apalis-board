@@ -2923,9 +2923,9 @@ dependencies = [
 
 [[package]]
 name = "leptos_i18n"
-version = "0.6.3"
+version = "0.6.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dcc35ac08ed34d9cf81c2acfbc1717046d9f7687aa7642945e280148199a6380"
+checksum = "b283373da9769de469d5fea64627f76138359f6738b863cbeb031bd3392f3bfd"
 dependencies = [
  "codee",
  "default-struct-builder",
@@ -2948,9 +2948,9 @@ dependencies = [
 
 [[package]]
 name = "leptos_i18n_codegen"
-version = "0.6.3"
+version = "0.6.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7e3e76160f137c9b80d0cd37cb9b8eba305f7f30acce8fa6f6e75c0f05ff678e"
+checksum = "adb5fe7ba5ee0d069173a0e354e2f8751583bac125deb2fef30e0910a99a6cca"
 dependencies = [
  "icu_locale",
  "leptos_i18n_parser",
@@ -2962,9 +2962,9 @@ dependencies = [
 
 [[package]]
 name = "leptos_i18n_macro"
-version = "0.6.3"
+version = "0.6.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f6c0c3f6296f6bcf52bde942b08977e8a9df5c02886bd607f6272e0ac0e91921"
+checksum = "0aa0978d076767d5e14e721603aeb7cd742d8c03605c1f3e51b3bb801b774f7f"
 dependencies = [
  "fixed_decimal",
  "icu_locale",
@@ -2981,9 +2981,9 @@ dependencies = [
 
 [[package]]
 name = "leptos_i18n_parser"
-version = "0.6.3"
+version = "0.6.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "78553df0b0f99d0e62e935f22a106d0a17efe7d580a538def17ee939a2001604"
+checksum = "c888f7a846edf432c4d2c782e131e794c15b4794bf82a6e66e14d8891fe14811"
 dependencies = [
  "fixed_decimal",
  "icu_locale",
