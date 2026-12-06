@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *ci(deps)*: bump cargo-bins/cargo-binstall from 1.28.0 to 1.29.0 ([#193](https://github.com/apalis-dev/apalis-board/pull/193))
 ## [1.4.0](https://github.com/apalis-dev/apalis-board/releases/tag/v1.4.0)
 
 - *ci(deps)*: bump cargo-bins/cargo-binstall from 1.27.0 to 1.28.0 ([#188](https://github.com/apalis-dev/apalis-board/pull/188))
