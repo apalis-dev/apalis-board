@@ -13,7 +13,7 @@ apalis-board = { path = "../../", features = [
     "actix",
     "ui",
 ] } # Replace path with version
-actix-web.workspace = true
+actix-web = { workspace = true, features = ["macros"] }
 serde.workspace = true
 futures.workspace = true
 tower.workspace = true
