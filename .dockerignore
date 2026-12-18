@@ -1,2 +1,12 @@
 */node_modules
 *.log
+.git
+.github
+target
+**/target
+.env
+.env.*
+**/*.log
+.DS_Store
+.idea
+.vscode
