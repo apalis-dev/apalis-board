@@ -5,7 +5,7 @@ exclude-unpublished = true
 unmaintained = "none"
 ignore = [
     "RUSTSEC-2026-0258", # h2 from actix
-    "RUSTSEC-2026-0459" # sqlite from apalis-sqlite
+    "RUSTSEC-2026-0594" # cookie 0.16.2
 ]
 
 [licenses]
