@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump tracing from 0.1.44 to 0.1.45 ([#199](https://github.com/apalis-dev/apalis-board/pull/199))
 - *deps(deps)*: bump leptos-struct-table from 0.19.1 to 0.20.0 ([#189](https://github.com/apalis-dev/apalis-board/pull/189))
 
 ## [1.5.0](https://github.com/apalis-dev/apalis-board/releases/tag/v1.5.0)
