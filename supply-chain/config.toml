@@ -413,7 +413,7 @@ version = "0.8.23"
 criteria = "safe-to-deploy"
 
 [[exemptions.crypto-common]]
-version = "0.1.6"
+version = "0.1.7"
 criteria = "safe-to-deploy"
 
 [[exemptions.crypto-common]]
@@ -641,7 +641,7 @@ version = "0.3.34"
 criteria = "safe-to-deploy"
 
 [[exemptions.generic-array]]
-version = "0.14.9"
+version = "0.14.7"
 criteria = "safe-to-deploy"
 
 [[exemptions.getrandom]]
@@ -1149,7 +1149,7 @@ version = "0.1.7"
 criteria = "safe-to-deploy"
 
 [[exemptions.local-waker]]
-version = "0.1.5"
+version = "0.1.6"
 criteria = "safe-to-deploy"
 
 [[exemptions.lock_api]]
@@ -1865,7 +1865,7 @@ version = "1.13.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.tokio]]
-version = "1.54.2"
+version = "1.55.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.tokio-macros]]
