@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.0](https://github.com/apalis-dev/apalis-board/releases/tag/v1.7.0)
+
 - *deps(deps)*: bump thiserror from 2.0.21 to 2.0.24 ([#202](https://github.com/apalis-dev/apalis-board/pull/202))
 ## [1.6.0](https://github.com/apalis-dev/apalis-board/releases/tag/v1.6.0)
 
